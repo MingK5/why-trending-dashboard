@@ -1,5 +1,7 @@
 # Why Trending – DEX Discovery Prototype
 
+![Dashboard Preview](./screenshot.jpg)
+
 ## Overview
 Why Trending is a React + Node.js prototype that analyzes live trending decentralized exchange (DEX) pools using the GeckoTerminal API.
 Instead of only displaying raw pool data, the system converts market signals into readable explanations such as:
